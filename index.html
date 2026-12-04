@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India HS 293399 | Export Business Model</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="eyebrow">TRADE ANALYTICS · INDIVIDUAL EXPORT BUSINESS MODEL</div>
+  <h1>India → Ireland</h1>
+  <p>HS 293399 · Nitrogen-containing heterocyclic compounds</p>
+  <div class="hero-note">A data-led market-entry model. Trade statistics are sourced from the supplied ITC Trade Map extracts; commercial inputs are explicitly illustrative.</div>
+</header>
+<nav>
+  <a href="#product">1 Product & code</a><a href="#edge">2 India's edge</a><a href="#markets">3 Market choice</a><a href="#volume">4 How much</a><a href="#money">5 Money & risk</a><a href="#access">6 Access</a>
+</nav>
+<main>
+<section id="product" class="panel">
+  <div class="section-head"><span>01</span><div><h2>Product & code</h2><p>Exact analytical scope: HS 293399 (six-digit level).</p></div></div>
+  <div class="callout"><b>Product classification</b><p>Heterocyclic compounds with nitrogen hetero-atom(s) only, within the exclusions specified by HS 293399. This is a six-digit chemical category and must not be equated with APIs alone.</p></div>
+  <div id="edge" class="section-head" style="margin-top:20px"><span>02</span><div><h2>India's edge</h2><p>Export position, revealed specialisation and unit-value comparison.</p></div></div>
+  <div class="kpis">
+    <div class="kpi"><label>India exports · 2025</label><strong id="expVal">$1,242.37m</strong><small>ITC Trade Map · USD</small></div>
+    <div class="kpi"><label>World share / rank</label><strong>4.38% · #4</strong><small>Reporter: India</small></div>
+    <div class="kpi"><label>RCA</label><strong id="rca">2.60</strong><small>WTO/WB merchandise totals</small></div>
+    <div class="kpi"><label>Unit value vs world</label><strong>+78.1%</strong><small>$151,085 vs $84,809 / tonne</small></div>
+  </div>
+  <div class="two-col">
+    <div class="callout"><b>What this does—and does not—mean</b><p>RCA above 1 indicates revealed export specialisation. The HS6 basket contains multiple compounds; the aggregate unit value is not a molecule-specific API selling price or quality indicator.</p></div>
+    <div class="callout"><b>Competitive context</b><p>Largest exporters by value: Switzerland (63.94% world share), China (12.76%) and Ireland (4.48%). These are same-HS competitors, not a verified export-basket similarity ranking.</p></div>
+  </div>
+  <p class="source">Sources: uploaded ITC Trade Map India/world exports (2025); World Bank WDI/WTO merchandise exports (2025). RCA = (India HS exports / India merchandise exports) ÷ (world HS exports / world merchandise exports).</p>
+</section>
+
+<section id="markets" class="panel">
+  <div class="section-head"><span>03</span><div><h2>Market choice: where to enter first?</h2><p>Five candidate markets scored on size, growth, unit value and estimated Indian penetration headroom.</p></div></div>
+  <div class="weight-grid">
+    <div><label>Import size <b id="wSizeText">35%</b></label><input id="wSize" type="range" min="0" max="100" value="35"></div>
+    <div><label>5-year growth <b id="wGrowthText">25%</b></label><input id="wGrowth" type="range" min="0" max="100" value="25"></div>
+    <div><label>Import unit value <b id="wUvText">20%</b></label><input id="wUv" type="range" min="0" max="100" value="20"></div>
+    <div><label>India share headroom <b id="wShareText">20%</b></label><input id="wShare" type="range" min="0" max="100" value="20"></div>
+  </div>
+  <p class="hint">Weights are normalised automatically to total 100%. Each criterion is ranked 1–5; 5 is most attractive. Lower Indian penetration receives a higher headroom score.</p>
+  <div class="table-wrap"><table id="marketTable"><thead><tr><th>Market</th><th>Imports ($m)</th><th>5Y growth</th><th>UV ($/t)</th><th>India exports ($m)</th><th>India share*</th><th>Score</th></tr></thead><tbody></tbody></table></div>
+  <div class="winner"><div><label>Selected market · live weighted score</label><strong id="winnerName">Ireland</strong><small id="winnerReason">Top score under base weights; USA is the size-led alternative.</small></div><div class="score" id="winnerScore">3.60</div></div>
+  <p class="source">*Calculated as India-reported exports to destination ÷ destination-reported total imports. This is a proxy and may differ from partner-reported shares due to mirror-data asymmetry. Trade Map 2025; values and growth as reported.</p>
+</section>
+
+<section id="model" class="panel">
+  <div class="section-head"><span>03</span><div><h2>Year-one volume & financial model</h2><p>Illustrative planning case only—not company quotes or a molecule-specific cost sheet.</p></div></div>
+  <div class="input-grid">
+    <div class="input-card"><label>Production / export capacity (kg per week)</label><input id="weeklyKg" type="number" min="0" value="400"><small>Editable bottom-up capacity</small></div>
+    <div class="input-card"><label>Supply / production weeks</label><input id="weeks" type="number" min="0" max="52" value="40"><small>40 operating weeks; not seasonal biology</small></div>
+    <div class="input-card"><label>Selling price (USD / kg)</label><input id="price" type="number" min="0" value="150"><small>Illustrative; near India's HS6 average unit value</small></div>
+    <div class="input-card"><label>Variable cost (USD / kg)</label><input id="unitCost" type="number" min="0" value="105"><small>Illustrative manufacturing, QA, pack & dispatch</small></div>
+    <div class="input-card"><label>Annual fixed costs (USD)</label><input id="fixedCost" type="number" min="0" value="500000"><small>Illustrative QA/regulatory, plant overhead, sales</small></div>
+    <div class="input-card"><label>Target share of Ireland imports (%)</label><input id="targetShare" type="number" min="0" max="5" step="0.05" value="0.25"><small>Illustrative attainable share assumption</small></div>
+  </div>
+  <div id="volume" class="section-head" style="margin-top:22px"><span>04</span><div><h2>How much?</h2><p>Bottom-up production capacity checked against top-down target-market demand.</p></div></div>
+  <div class="formula-strip"><span>Bottom-up capacity</span><b id="capacityVal">16,000 kg</b><span>Top-down target demand</span><b id="topdownVal">13,531 kg</b><span>Planned volume</span><b id="plannedVal">13,531 kg</b></div>
+  <div id="money" class="section-head" style="margin-top:22px"><span>05</span><div><h2>Money & risk</h2><p>Live revenue, profit, break-even and two downside scenarios.</p></div></div>
+  <div class="kpis financial">
+    <div class="kpi"><label>Chosen market</label><strong id="sumMarket">Ireland</strong></div>
+    <div class="kpi"><label>Annual volume</label><strong id="sumVolume">13,531 kg</strong></div>
+    <div class="kpi"><label>Revenue</label><strong id="sumRevenue">$2.03m</strong></div>
+    <div class="kpi"><label>Operating profit</label><strong id="sumProfit">$108.9k</strong></div>
+    <div class="kpi"><label>Break-even</label><strong id="sumBE">11,111 kg</strong></div>
+    <div class="kpi worst"><label>Worst-case profit</label><strong id="sumWorst">-$149.9k</strong></div>
+  </div>
+  <div class="two-col">
+    <div class="callout"><b>Stress test A · price shock</b><p id="stressA">Selling price falls 10%; profit becomes negative.</p></div>
+    <div class="callout"><b>Stress test B · demand and cost shock</b><p id="stressB">Volume falls 25%; variable cost rises 10%.</p></div>
+  </div>
+  <p class="hint">Top-down demand = 0.25% × Ireland's 2025 HS293399 imports (USD 811.847m) ÷ assumed selling price. Planned volume is the lower of top-down demand and bottom-up capacity. The market's reported unit value is unusually high and may reflect product mix; do not treat it as a comparable API price.</p>
+</section>
+
+<section id="access" class="panel">
+  <div class="section-head"><span>06</span><div><h2>Market access & execution plan</h2><p>Ireland is inside the EU customs territory; product-specific CN/TARIC classification is required beyond HS6.</p></div></div>
+  <div class="table-wrap"><table><thead><tr><th>Origin competitor</th><th>Indicative EU tariff treatment</th><th>Interpretation</th></tr></thead><tbody>
+  <tr><td>India</td><td>MFN / 6.5% indicative CN 29339980; India GSP preference suspended for chemicals in 2026–28</td><td>Assume MFN pending exact TARIC line and origin confirmation</td></tr>
+  <tr><td>China</td><td>MFN / 6.5% indicative CN 29339980</td><td>No EU preference established in this comparison</td></tr>
+  <tr><td>Switzerland</td><td>0% preferential for qualifying Swiss-origin industrial goods</td><td>EU–Switzerland FTA; origin rules apply</td></tr>
+  </tbody></table></div>
+  <div class="two-col">
+    <div class="callout"><b>Three material regulatory barriers</b><ol><li>EU GMP: written confirmation from exporting-country authority for imported APIs, where required.</li><li>HPRA registration of active-substance manufacturers, importers and distributors.</li><li>GDP compliance and inspection of active-substance distribution chain.</li></ol><small>These are three key requirements identified—not an exhaustive MacMap NTM count. MacMap count unavailable.</small></div>
+    <div class="callout"><b>Route, risks & fallback</b><p><b>Route:</b> Indian manufacturing hub → Nhava Sheva/Mundra → Rotterdam/Antwerp → Dublin (sea); air freight via a European hub for urgent/high-value consignments.</p><p><b>Risks:</b> HS6 product-mix mismatch, tariff-line uncertainty, GMP/site qualification, price competition and concentration.</p><p><b>Fallback:</b> US market (largest shortlisted import market; $1.384bn), subject to FDA/API establishment and importer requirements.</p></div>
+  </div>
+  <p class="source">Tariff is indicative for CN 29339980 only; HS6 alone cannot establish exact CN8/TARIC10 line or product-specific measures. No MacMap NTM count or exhaustive trade-remedy clearance is claimed.</p>
+</section>
+<footer>
+  <b>Method note</b><p>All Trade Map figures are from the user's uploaded 2025 extracts. Mirror import files showed material inconsistencies and were not used to replace reporter data. Market selection is an ordinal, weighted screening tool—not a forecast. Commercial inputs are illustrative and must be replaced by product/company quotations before investment.</p>
+  <p>Sources: ITC Trade Map (user-provided extracts); World Bank WDI/WTO merchandise exports; European Commission TARIC & Access2Markets; Commission Implementing Regulation (EU) 2025/1909; European Commission GMP guidance; HPRA active-substance registration.</p>
+</footer>
+</main>
+<script src="script.js"></script>
+</body></html>
